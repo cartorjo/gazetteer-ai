@@ -18,3 +18,13 @@ Weekly entries, exits, rank moves of three or more places, new `review` flags an
 - Rank moves of 3+ places: every previously ranked entry below #35 moved down 3 or more places because of the new entries above it (for example vllm 42 -> 46, ragflow 43 -> 47, openhands 45 -> 49, crawl4ai 50 -> 55); no entry moved because of its own star change.
 - New `review` flags: moli (star/fork ratio 36.3 above 3x cohort median); voicestudio (human decision: voice cloning and dubbing against the responsible-use rule). odysseus stays in review.
 - Newly inactive: funnlp (no push since 2024-05-10) was added as learning and demoted to excluded; deepseek-r1 recorded as excluded (model release, inactive).
+
+## 2026-11-30 - weekly update (1 new, 1 out)
+
+- Entries into the top 48: understand-anything (#47, back from near miss).
+- Exits from the top 48 (now unranked, under review): orca (star jump 28% since 2026-11-03, integrity rule).
+- New near miss: hyperframes (#51, 92,890 stars, added as ranked, claude_tooling).
+- Also added: craft-anything, dsh-go, dsh-superagent-prototype, elephant-goldfish-model (ranked, below the near misses); unslop (rising); artex, droiddeck, pdfcraft, gpu-unlock (excluded, reasons in projects.yaml).
+- Rank moves of 3+ places in the top 53: autogpt 12 -> 15, ui-ux-pro-max-skill 25 -> 22, graphify 26 -> 23, langchain 22 -> 25, taste-skill 39 -> 34, browser-use 32 -> 35, impeccable 45 -> 38, archify 48 -> 45, understand-anything 52 -> 47.
+- New `review` flags: orca (integrity, star jump); lemo-opuscar (license NOASSERTION). odysseus, voicestudio and moli stay in review.
+- Newly inactive: none.
