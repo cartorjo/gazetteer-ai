@@ -18,3 +18,12 @@ Weekly entries, exits, rank moves of three or more places, new `review` flags an
 - Rank moves of 3+ places: every previously ranked entry below #35 moved down 3 or more places because of the new entries above it (for example vllm 42 -> 46, ragflow 43 -> 47, openhands 45 -> 49, crawl4ai 50 -> 55); no entry moved because of its own star change.
 - New `review` flags: moli (star/fork ratio 36.3 above 3x cohort median); voicestudio (human decision: voice cloning and dubbing against the responsible-use rule). odysseus stays in review.
 - Newly inactive: funnlp (no push since 2024-05-10) was added as learning and demoted to excluded; deepseek-r1 recorded as excluded (model release, inactive).
+
+## 2026-12-07 - weekly update (1 new, 2 out)
+
+- Entries into the top 48: hyperframes (#47).
+- Exits from the top 48: orca (moved to `review`, see below) and ragflow (now a near miss).
+- Also added below the top 48: dsh-go, unslop, lemo-opuscar, elephant-goldfish-model, dsh-superagent-prototype (ranked); craft-anything, artex (review); droiddeck, pdfcraft, gpu-unlock, misterdownloadmanager, solidcraft (excluded, not AI-first).
+- Rank moves of 3+ places: tensorflow 10 -> 13, autogpt 12 -> 15, ponytail 15 -> 11, langflow 20 -> 23, langchain 22 -> 25, ui-ux-pro-max-skill 25 -> 20, graphify 26 -> 22, browser-use 32 -> 37, taste-skill 39 -> 31, impeccable 45 -> 35, archify 48 -> 45, understand-anything 52 -> 48, omniroute 58 -> 52, jev-ultrafast 66 -> 71. Most are caused by the integrity demotions and the new entry, not by their own star change alone.
+- New `review` flags: orca (star jump 41% since 2026-11-03), strata (star jump 40% since 2026-11-03), craft-anything (responsible use: rebuilds existing software, needs human decision), artex (responsible use: autonomous offensive security tool, needs human decision). odysseus, moli and voicestudio stay in review.
+- Newly inactive: none. voicestudio could not be resolved via the search API; values kept.
