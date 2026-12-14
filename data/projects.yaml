@@ -5,12 +5,12 @@
   repo: openclaw/openclaw
   category: assistants
   description: personal AI assistant on any OS and channel
-  stars: 393816
-  forks: 82784
-  stars_checked: 2026-11-03
+  stars: 396132
+  forks: 83229
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:13:43Z'
+  pushed_at: '2026-12-14T06:37:35Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -21,12 +21,12 @@
   repo: obra/superpowers
   category: agent-skills
   description: spec, plan, TDD and subagent-driven development skills
-  stars: 311616
-  forks: 27724
-  stars_checked: 2026-11-03
+  stars: 337461
+  forks: 30133
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T02:51:39Z'
+  pushed_at: '2026-12-12T00:33:23Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -37,12 +37,12 @@
   repo: mattpocock/skills
   category: agent-skills
   description: small, composable engineering skills for coding agents
-  stars: 310949
-  forks: 26155
-  stars_checked: 2026-11-03
+  stars: 346579
+  forks: 29437
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-01T11:42:33Z'
+  pushed_at: '2026-12-13T20:52:23Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -53,12 +53,12 @@
   repo: affaan-m/ECC
   category: agent-skills
   description: skills, instincts, memory and security for agent harnesses
-  stars: 296191
-  forks: 43818
-  stars_checked: 2026-11-03
+  stars: 322547
+  forks: 47197
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T04:56:08Z'
+  pushed_at: '2026-12-14T04:56:25Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -69,12 +69,12 @@
   repo: deepseek-ai/deepseek-harness
   category: coding-agents
   description: '"everything is a plugin" agent harness'
-  stars: 270698
-  forks: 32900
-  stars_checked: 2026-11-03
+  stars: 294637
+  forks: 37053
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T07:58:43Z'
+  pushed_at: '2026-12-12T11:33:26Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -85,12 +85,12 @@
   repo: NousResearch/hermes-agent
   category: assistants
   description: self-improving agent with a learning loop
-  stars: 260108
-  forks: 57307
-  stars_checked: 2026-11-03
-  license: MIT
+  stars: 271823
+  forks: 62476
+  stars_checked: 2026-12-14
+  license: NOASSERTION
   license_flag: null
-  pushed_at: '2026-11-03T14:09:41Z'
+  pushed_at: '2026-12-14T06:37:17Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -101,12 +101,12 @@
   repo: anomalyco/opencode
   category: coding-agents
   description: provider-agnostic terminal coding agent
-  stars: 224258
-  forks: 30177
-  stars_checked: 2026-11-03
+  stars: 232914
+  forks: 31952
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:08:14Z'
+  pushed_at: '2026-12-14T06:36:38Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -117,12 +117,12 @@
   repo: n8n-io/n8n
   category: agent-frameworks
   description: fair-code workflow automation with native AI agents
-  stars: 209438
-  forks: 61364
-  stars_checked: 2026-11-03
+  stars: 214077
+  forks: 61850
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: fair-code
-  pushed_at: '2026-11-03T14:11:00Z'
+  pushed_at: '2026-12-14T06:36:38Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -133,12 +133,12 @@
   repo: tensorflow/tensorflow
   category: foundations
   description: Google's end-to-end ML framework
-  stars: 201282
-  forks: 78200
-  stars_checked: 2026-11-03
+  stars: 201324
+  forks: 77201
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T13:59:59Z'
+  pushed_at: '2026-12-14T05:19:42Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -149,12 +149,12 @@
   repo: firecrawl/firecrawl
   category: data-rag
   description: web search, scrape and interact API for agents
-  stars: 198195
-  forks: 10469
-  stars_checked: 2026-11-03
+  stars: 220142
+  forks: 11606
+  stars_checked: 2026-12-14
   license: AGPL-3.0
   license_flag: null
-  pushed_at: '2026-11-03T12:51:59Z'
+  pushed_at: '2026-12-14T00:56:22Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -165,12 +165,12 @@
   repo: Significant-Gravitas/AutoGPT
   category: agent-frameworks
   description: platform for building and running autonomous agents
-  stars: 187884
-  forks: 45903
-  stars_checked: 2026-11-03
+  stars: 188500
+  forks: 45792
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: mixed
-  pushed_at: '2026-11-03T14:11:28Z'
+  pushed_at: '2026-12-14T06:26:09Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -181,12 +181,12 @@
   repo: ollama/ollama
   category: inference
   description: run open models locally with one command
-  stars: 185783
-  forks: 18889
-  stars_checked: 2026-11-03
+  stars: 190150
+  forks: 19594
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T06:11:27Z'
+  pushed_at: '2026-12-13T19:51:45Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -197,12 +197,12 @@
   repo: DietrichGebert/ponytail
   category: agent-skills
   description: simplicity and YAGNI decision discipline
-  stars: 183402
-  forks: 10131
-  stars_checked: 2026-11-03
+  stars: 212412
+  forks: 12828
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-10-29T11:59:31Z'
+  pushed_at: '2026-12-13T04:58:39Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -213,12 +213,12 @@
   repo: anthropics/skills
   category: agent-skills
   description: Anthropic's public skills for Claude, from documents to MCP generation
-  stars: 186997
-  forks: 22082
-  stars_checked: 2026-11-03
+  stars: 207844
+  forks: 24345
+  stars_checked: 2026-12-14
   license: null
   license_flag: mixed
-  pushed_at: '2026-10-28T19:20:39Z'
+  pushed_at: '2026-12-04T17:29:03Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -229,12 +229,12 @@
   repo: huggingface/transformers
   category: foundations
   description: model-definition framework for text, vision, audio and multimodal
-  stars: 168488
-  forks: 35098
-  stars_checked: 2026-11-03
+  stars: 169808
+  forks: 35491
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T14:12:01Z'
+  pushed_at: '2026-12-14T05:54:32Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -245,12 +245,12 @@
   repo: langgenius/dify
   category: agent-frameworks
   description: agentic workflows and RAG pipelines in one workspace
-  stars: 160319
-  forks: 25355
-  stars_checked: 2026-11-03
+  stars: 163012
+  forks: 25793
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: modified-apache
-  pushed_at: '2026-11-03T14:14:18Z'
+  pushed_at: '2026-12-14T06:37:18Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -261,12 +261,12 @@
   repo: open-webui/open-webui
   category: chat-uis
   description: self-hosted UI for Ollama and OpenAI-compatible APIs
-  stars: 157643
-  forks: 22935
-  stars_checked: 2026-11-03
+  stars: 161014
+  forks: 23336
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: modified-bsd
-  pushed_at: '2026-11-03T13:58:47Z'
+  pushed_at: '2026-12-13T20:31:16Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -277,12 +277,12 @@
   repo: langflow-ai/langflow
   category: agent-frameworks
   description: visual builder for agents and workflows
-  stars: 156285
-  forks: 10320
-  stars_checked: 2026-11-03
+  stars: 157259
+  forks: 10516
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T12:40:43Z'
+  pushed_at: '2026-12-14T02:47:55Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -293,12 +293,12 @@
   repo: msitarzewski/agency-agents
   category: agent-skills
   description: roster of specialized expert agent personas
-  stars: 166237
-  forks: 26929
-  stars_checked: 2026-11-03
+  stars: 175206
+  forks: 28663
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-10-25T01:43:20Z'
+  pushed_at: '2026-12-03T17:06:38Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -309,12 +309,12 @@
   repo: langchain-ai/langchain
   category: agent-frameworks
   description: the agent engineering framework
-  stars: 148941
-  forks: 25046
-  stars_checked: 2026-11-03
+  stars: 150766
+  forks: 25290
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T08:27:25Z'
+  pushed_at: '2026-12-14T05:11:16Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -325,12 +325,12 @@
   repo: Comfy-Org/ComfyUI
   category: generative-media
   description: node-graph diffusion GUI, API and backend
-  stars: 144801
-  forks: 17260
-  stars_checked: 2026-11-03
+  stars: 151225
+  forks: 18172
+  stars_checked: 2026-12-14
   license: GPL-3.0
   license_flag: null
-  pushed_at: '2026-11-03T14:14:23Z'
+  pushed_at: '2026-12-14T06:33:28Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -341,12 +341,12 @@
   repo: Graphify-Labs/graphify
   category: agent-memory
   description: queryable code and document knowledge graph
-  stars: 141590
-  forks: 13542
-  stars_checked: 2026-11-03
+  stars: 160687
+  forks: 15502
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-02T19:38:53Z'
+  pushed_at: '2026-12-13T21:58:48Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -357,12 +357,12 @@
   repo: github/spec-kit
   category: agent-skills
   description: GitHub's spec-driven development toolkit
-  stars: 146281
-  forks: 13121
-  stars_checked: 2026-11-03
+  stars: 155470
+  forks: 13947
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T23:40:27Z'
+  pushed_at: '2026-12-11T20:40:56Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -373,12 +373,12 @@
   repo: farion1231/cc-switch
   category: coding-agents
   description: desktop switcher for Claude Code, Codex, OpenCode and more
-  stars: 151473
-  forks: 9964
-  stars_checked: 2026-11-03
+  stars: 161046
+  forks: 10473
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T10:29:47Z'
+  pushed_at: '2026-12-14T05:44:39Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -389,12 +389,12 @@
   repo: harry0703/MoneyPrinterTurbo
   category: generative-media
   description: topic-to-HD short video pipeline
-  stars: 138053
-  forks: 22041
-  stars_checked: 2026-11-03
+  stars: 149086
+  forks: 24091
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T23:29:07Z'
+  pushed_at: '2026-12-13T10:08:14Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -405,12 +405,12 @@
   repo: ggml-org/llama.cpp
   category: inference
   description: LLM inference in C/C++
-  stars: 133257
-  forks: 25096
-  stars_checked: 2026-11-03
+  stars: 139177
+  forks: 27153
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:13:57Z'
+  pushed_at: '2026-12-14T06:27:31Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -421,12 +421,12 @@
   repo: openai/codex
   category: coding-agents
   description: OpenAI's Rust terminal coding agent
-  stars: 132980
-  forks: 21045
-  stars_checked: 2026-11-03
+  stars: 138346
+  forks: 21896
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T13:39:18Z'
+  pushed_at: '2026-12-14T03:17:53Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -437,12 +437,12 @@
   repo: garrytan/gstack
   category: agent-skills
   description: opinionated Claude Code role toolkit (CEO, eng, QA)
-  stars: 138784
-  forks: 20572
-  stars_checked: 2026-11-03
+  stars: 143923
+  forks: 21375
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:06:59Z'
+  pushed_at: '2026-12-14T06:36:28Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -453,12 +453,12 @@
   repo: nextlevelbuilder/ui-ux-pro-max-skill
   category: agent-skills
   description: UI/UX design intelligence skill
-  stars: 144617
-  forks: 15301
-  stars_checked: 2026-11-03
+  stars: 163451
+  forks: 17166
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T16:10:22Z'
+  pushed_at: '2026-12-13T13:04:24Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -469,12 +469,12 @@
   repo: browser-use/browser-use
   category: agent-frameworks
   description: Python library for AI browser agents
-  stars: 119931
-  forks: 13373
-  stars_checked: 2026-11-03
+  stars: 123413
+  forks: 13826
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T01:31:56Z'
+  pushed_at: '2026-12-12T03:48:42Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -485,12 +485,12 @@
   repo: TauricResearch/TradingAgents
   category: vertical-apps
   description: multi-agent LLM trading framework
-  stars: 120182
-  forks: 22991
-  stars_checked: 2026-11-03
+  stars: 126288
+  forks: 24136
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-10-27T08:43:04Z'
+  pushed_at: '2026-12-13T20:12:36Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -501,12 +501,12 @@
   repo: earendil-works/pi
   category: coding-agents
   description: unified LLM API, agent loop, TUI and coding CLI
-  stars: 119778
-  forks: 15373
-  stars_checked: 2026-11-03
+  stars: 127038
+  forks: 16482
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T13:56:55Z'
+  pushed_at: '2026-12-14T04:10:27Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -517,12 +517,12 @@
   repo: JuliusBrussee/caveman
   category: agent-skills
   description: token-cutting terse-output skill and proxy
-  stars: 117101
-  forks: 6807
-  stars_checked: 2026-11-03
+  stars: 126620
+  forks: 7408
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T07:21:24Z'
+  pushed_at: '2026-12-08T21:35:11Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -533,12 +533,12 @@
   repo: paperclipai/paperclip
   category: assistants
   description: manage fleets of agents at work
-  stars: 110729
-  forks: 18324
-  stars_checked: 2026-11-03
+  stars: 121677
+  forks: 20333
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:11:08Z'
+  pushed_at: '2026-12-14T06:23:48Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -549,12 +549,12 @@
   repo: thedotmack/claude-mem
   category: agent-memory
   description: persistent cross-session agent memory
-  stars: 111408
-  forks: 9707
-  stars_checked: 2026-11-03
+  stars: 122832
+  forks: 10750
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T03:52:52Z'
+  pushed_at: '2026-12-14T06:08:20Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -565,12 +565,12 @@
   repo: google-gemini/gemini-cli
   category: coding-agents
   description: Google's open-source Gemini terminal agent
-  stars: 108698
-  forks: 14921
-  stars_checked: 2026-11-03
+  stars: 109958
+  forks: 15156
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T01:18:35Z'
+  pushed_at: '2026-12-14T01:16:10Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -581,12 +581,12 @@
   repo: Panniantong/Agent-Reach
   category: data-rag
   description: web, social and repo access with routing
-  stars: 108307
-  forks: 9663
-  stars_checked: 2026-11-03
+  stars: 120128
+  forks: 10895
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-01T07:23:13Z'
+  pushed_at: '2026-12-12T07:17:28Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -597,12 +597,12 @@
   repo: pytorch/pytorch
   category: foundations
   description: tensors and dynamic neural nets with GPU acceleration
-  stars: 105100
-  forks: 31326
-  stars_checked: 2026-11-03
+  stars: 105978
+  forks: 30661
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: null
-  pushed_at: '2026-11-03T14:12:27Z'
+  pushed_at: '2026-12-14T06:37:47Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -613,12 +613,12 @@
   repo: nexu-io/open-design
   category: vertical-apps
   description: coding agent as design engine (prototypes, slides, video)
-  stars: 105663
-  forks: 12047
-  stars_checked: 2026-11-03
+  stars: 112169
+  forks: 12601
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T11:13:21Z'
+  pushed_at: '2026-12-14T03:15:08Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -629,12 +629,12 @@
   repo: addyosmani/agent-skills
   category: agent-skills
   description: production-grade engineering skills
-  stars: 112954
-  forks: 11823
-  stars_checked: 2026-11-03
+  stars: 124634
+  forks: 12989
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-01T19:24:49Z'
+  pushed_at: '2026-12-03T05:46:19Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -645,12 +645,12 @@
   repo: vllm-project/vllm
   category: inference
   description: high-throughput, memory-efficient LLM serving
-  stars: 96220
-  forks: 24354
-  stars_checked: 2026-11-03
+  stars: 98835
+  forks: 26179
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T13:57:09Z'
+  pushed_at: '2026-12-14T06:31:01Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -661,12 +661,12 @@
   repo: tt-a1i/archify
   category: agent-memory
   description: codebases and plans as interactive diagrams
-  stars: 93025
-  forks: 6348
-  stars_checked: 2026-11-03
+  stars: 109813
+  forks: 7585
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T11:24:12Z'
+  pushed_at: '2026-12-14T05:25:36Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -677,12 +677,12 @@
   repo: OpenHands/OpenHands
   category: coding-agents
   description: AI-driven software development platform
-  stars: 92569
-  forks: 12345
-  stars_checked: 2026-11-03
+  stars: 95508
+  forks: 12831
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:11:56Z'
+  pushed_at: '2026-12-14T06:03:54Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -693,12 +693,12 @@
   repo: PaddlePaddle/PaddleOCR
   category: data-rag
   description: PDFs and images to LLM-ready structured data
-  stars: 92195
-  forks: 11619
-  stars_checked: 2026-11-03
+  stars: 94388
+  forks: 11813
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-09-16T03:31:50Z'
+  pushed_at: '2026-12-03T07:14:18Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -709,12 +709,12 @@
   repo: infiniflow/ragflow
   category: data-rag
   description: RAG engine fused with agent capabilities
-  stars: 93427
-  forks: 11218
-  stars_checked: 2026-11-03
+  stars: 95521
+  forks: 11606
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T13:09:26Z'
+  pushed_at: '2026-12-14T06:15:15Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -725,12 +725,12 @@
   repo: Egonex-AI/Understand-Anything
   category: agent-memory
   description: interactive codebase knowledge graph
-  stars: 90163
-  forks: 7699
-  stars_checked: 2026-11-03
+  stars: 96355
+  forks: 8198
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-10-26T07:05:22Z'
+  pushed_at: '2026-12-13T19:53:50Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -741,9 +741,9 @@
   repo: ChatGPTNextWeb/NextChat
   category: chat-uis
   description: lightweight cross-platform AI chat client
-  stars: 88938
-  forks: 58639
-  stars_checked: 2026-11-03
+  stars: 88973
+  forks: 58249
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
   pushed_at: '2026-10-20T10:19:31Z'
@@ -757,12 +757,12 @@
   repo: Leonxlnx/taste-skill
   category: agent-skills
   description: anti-generic "good taste" design skill
-  stars: 109268
-  forks: 7359
-  stars_checked: 2026-11-03
+  stars: 129048
+  forks: 8759
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:12:47Z'
+  pushed_at: '2026-12-14T06:23:36Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -773,12 +773,12 @@
   repo: koala73/worldmonitor
   category: vertical-apps
   description: AI-powered global news and situational dashboard
-  stars: 90059
-  forks: 13922
-  stars_checked: 2026-11-03
+  stars: 94411
+  forks: 14990
+  stars_checked: 2026-12-14
   license: AGPL-3.0
   license_flag: null
-  pushed_at: '2026-11-03T12:46:26Z'
+  pushed_at: '2026-12-14T06:31:37Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -789,12 +789,12 @@
   repo: unclecode/crawl4ai
   category: data-rag
   description: any website to clean, LLM-ready Markdown
-  stars: 86823
-  forks: 9050
-  stars_checked: 2026-11-03
+  stars: 88962
+  forks: 9315
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T14:10:53Z'
+  pushed_at: '2026-11-30T11:27:36Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -805,12 +805,12 @@
   repo: rtk-ai/rtk
   category: coding-agents
   description: CLI proxy that compresses tool output to cut agent token use
-  stars: 85420
-  forks: 5471
-  stars_checked: 2026-11-03
+  stars: 89812
+  forks: 5816
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T09:56:40Z'
+  pushed_at: '2026-12-13T20:47:24Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -821,12 +821,12 @@
   repo: bytedance/deer-flow
   category: agent-frameworks
   description: deep research framework combining LLMs with search and tools
-  stars: 84938
-  forks: 11941
-  stars_checked: 2026-11-03
+  stars: 86428
+  forks: 12243
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T07:06:53Z'
+  pushed_at: '2026-12-14T03:43:48Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -837,12 +837,12 @@
   repo: opendatalab/MinerU
   category: data-rag
   description: PDF to Markdown and JSON extraction for LLM pipelines
-  stars: 83053
-  forks: 6881
-  stars_checked: 2026-11-03
+  stars: 85173
+  forks: 7011
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: mixed
-  pushed_at: '2026-11-03T12:08:44Z'
+  pushed_at: '2026-12-14T05:07:47Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -853,12 +853,12 @@
   repo: lobehub/lobehub
   category: chat-uis
   description: self-hosted AI agent workspace with knowledge base and plugins
-  stars: 83772
-  forks: 16038
-  stars_checked: 2026-11-03
+  stars: 86659
+  forks: 16422
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: modified-apache
-  pushed_at: '2026-11-03T14:13:19Z'
+  pushed_at: '2026-12-14T06:37:01Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -869,12 +869,12 @@
   repo: unslothai/unsloth
   category: training
   description: fast local fine-tuning and training UI
-  stars: 79003
-  forks: 7360
-  stars_checked: 2026-11-03
+  stars: 83899
+  forks: 7939
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T14:14:16Z'
+  pushed_at: '2026-12-14T06:35:07Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -885,12 +885,12 @@
   repo: hiyouga/LlamaFactory
   category: training
   description: unified fine-tuning of 100+ LLMs and VLMs
-  stars: 75868
-  forks: 9340
-  stars_checked: 2026-11-03
+  stars: 76555
+  forks: 9638
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T12:54:27Z'
+  pushed_at: '2026-12-11T10:27:04Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -901,12 +901,12 @@
   repo: ray-project/ray
   category: training
   description: distributed AI compute engine (Train, Data, Serve)
-  stars: 44192
-  forks: 8241
-  stars_checked: 2026-11-03
+  stars: 44529
+  forks: 8386
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T14:08:35Z'
+  pushed_at: '2026-12-14T06:36:03Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -917,12 +917,12 @@
   repo: NVIDIA/Megatron-LM
   category: training
   description: large-scale transformer training (Megatron Core)
-  stars: 18319
-  forks: 4699
-  stars_checked: 2026-11-03
+  stars: 18749
+  forks: 5084
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: null
-  pushed_at: '2026-11-03T14:13:38Z'
+  pushed_at: '2026-12-14T06:32:29Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -933,12 +933,12 @@
   repo: modelscope/ms-swift
   category: training
   description: PEFT, SFT, DPO and GRPO for 600+ LLMs
-  stars: 16028
-  forks: 1783
-  stars_checked: 2026-11-03
+  stars: 16311
+  forks: 1875
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T11:32:05Z'
+  pushed_at: '2026-12-14T03:24:46Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -949,12 +949,12 @@
   repo: huggingface/trl
   category: training
   description: post-training (SFT, DPO, GRPO)
-  stars: 19663
-  forks: 3115
-  stars_checked: 2026-11-03
+  stars: 20002
+  forks: 3204
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T14:03:30Z'
+  pushed_at: '2026-12-14T06:23:17Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -965,12 +965,12 @@
   repo: deepspeedai/DeepSpeed
   category: training
   description: ZeRO and distributed training optimization
-  stars: 43286
-  forks: 5061
-  stars_checked: 2026-11-03
+  stars: 43439
+  forks: 5122
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T13:56:13Z'
+  pushed_at: '2026-12-14T06:37:09Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -981,12 +981,12 @@
   repo: huggingface/peft
   category: training
   description: parameter-efficient fine-tuning
-  stars: 21872
-  forks: 2645
-  stars_checked: 2026-11-03
+  stars: 22017
+  forks: 2733
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T03:28:14Z'
+  pushed_at: '2026-12-11T16:17:35Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -997,12 +997,12 @@
   repo: verl-project/verl
   category: training
   description: RL post-training for LLMs
-  stars: 24116
-  forks: 4862
-  stars_checked: 2026-11-03
+  stars: 24560
+  forks: 5066
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T13:16:46Z'
+  pushed_at: '2026-12-14T05:30:20Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1013,12 +1013,12 @@
   repo: sgl-project/sglang
   category: inference
   description: high-performance LLM and multimodal serving
-  stars: 38408
-  forks: 10119
-  stars_checked: 2026-11-03
+  stars: 39810
+  forks: 11515
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T13:57:21Z'
+  pushed_at: '2026-12-14T06:37:46Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1029,12 +1029,12 @@
   repo: NVIDIA/TensorRT-LLM
   category: inference
   description: optimized LLM inference on NVIDIA GPUs
-  stars: 14999
-  forks: 2901
-  stars_checked: 2026-11-03
+  stars: 15260
+  forks: 3026
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: null
-  pushed_at: '2026-11-03T13:08:05Z'
+  pushed_at: '2026-12-14T06:06:39Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1045,12 +1045,12 @@
   repo: flashinfer-ai/flashinfer
   category: inference
   description: kernel library for LLM serving
-  stars: 6846
-  forks: 1691
-  stars_checked: 2026-11-03
+  stars: 7107
+  forks: 1937
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T14:09:02Z'
+  pushed_at: '2026-12-14T03:24:29Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1061,12 +1061,12 @@
   repo: EleutherAI/lm-evaluation-harness
   category: evaluation
   description: the de facto LLM benchmark harness
-  stars: 14386
-  forks: 3757
-  stars_checked: 2026-11-03
+  stars: 14667
+  forks: 3926
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-09-14T10:51:06Z'
+  pushed_at: '2026-12-09T16:12:08Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1077,12 +1077,12 @@
   repo: TransformerLensOrg/TransformerLens
   category: evaluation
   description: mechanistic interpretability library
-  stars: 4034
-  forks: 729
-  stars_checked: 2026-11-03
+  stars: 4156
+  forks: 773
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T21:22:14Z'
+  pushed_at: '2026-12-11T06:23:08Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1093,12 +1093,12 @@
   repo: NVIDIA-NeMo/Guardrails
   category: safety
   description: programmable guardrails for LLM apps
-  stars: 7421
-  forks: 895
-  stars_checked: 2026-11-03
+  stars: 7691
+  forks: 950
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: null
-  pushed_at: '2026-11-03T10:36:51Z'
+  pushed_at: '2026-12-12T11:53:14Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1109,12 +1109,12 @@
   repo: BerriAI/litellm
   category: mlops
   description: AI gateway for 100+ LLM APIs with cost tracking
-  stars: 62627
-  forks: 12973
-  stars_checked: 2026-11-03
+  stars: 65066
+  forks: 14056
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: mixed
-  pushed_at: '2026-11-03T14:14:10Z'
+  pushed_at: '2026-12-14T06:35:34Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1125,12 +1125,12 @@
   repo: langfuse/langfuse
   category: mlops
   description: open-source agent evals and observability
-  stars: 36949
-  forks: 4149
-  stars_checked: 2026-11-03
+  stars: 38564
+  forks: 4458
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: mixed
-  pushed_at: '2026-11-03T14:13:24Z'
+  pushed_at: '2026-12-14T06:25:43Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1141,12 +1141,12 @@
   repo: mlflow/mlflow
   category: mlops
   description: AI engineering platform for agents, LLMs and ML models
-  stars: 28645
-  forks: 6576
-  stars_checked: 2026-11-03
+  stars: 29219
+  forks: 6739
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T13:36:22Z'
+  pushed_at: '2026-12-14T06:30:00Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1157,12 +1157,12 @@
   repo: docling-project/docling
   category: data-rag
   description: document preparation for gen AI
-  stars: 70056
-  forks: 5262
-  stars_checked: 2026-11-03
+  stars: 71937
+  forks: 5616
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:02:11Z'
+  pushed_at: '2026-12-12T03:27:59Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1173,12 +1173,12 @@
   repo: mem0ai/mem0
   category: agent-memory
   description: memory layer for AI agents
-  stars: 68329
-  forks: 8111
-  stars_checked: 2026-11-03
+  stars: 70455
+  forks: 8420
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-10-30T21:36:23Z'
+  pushed_at: '2026-12-11T12:50:25Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1189,12 +1189,12 @@
   repo: milvus-io/milvus
   category: data-rag
   description: cloud-native vector database
-  stars: 46572
-  forks: 4327
-  stars_checked: 2026-11-03
+  stars: 46870
+  forks: 4370
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T13:48:05Z'
+  pushed_at: '2026-12-14T06:28:14Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1205,12 +1205,12 @@
   repo: langchain-ai/langgraph
   category: agent-frameworks
   description: resilient stateful agents
-  stars: 44393
-  forks: 7629
-  stars_checked: 2026-11-03
+  stars: 46291
+  forks: 8042
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:13:53Z'
+  pushed_at: '2026-12-14T05:12:56Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1221,12 +1221,12 @@
   repo: HKUDS/LightRAG
   category: data-rag
   description: simple, fast RAG
-  stars: 40509
-  forks: 5754
-  stars_checked: 2026-11-03
+  stars: 41166
+  forks: 5906
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-10-29T18:05:03Z'
+  pushed_at: '2026-12-13T22:23:26Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1237,12 +1237,12 @@
   repo: microsoft/graphrag
   category: data-rag
   description: graph-based RAG
-  stars: 36541
-  forks: 3869
-  stars_checked: 2026-11-03
+  stars: 37049
+  forks: 3932
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T07:24:01Z'
+  pushed_at: '2026-12-14T00:32:00Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1253,12 +1253,12 @@
   repo: crewAIInc/crewAI
   category: agent-frameworks
   description: role-playing multi-agent orchestration
-  stars: 60451
-  forks: 9018
-  stars_checked: 2026-11-03
+  stars: 61849
+  forks: 9509
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T13:45:50Z'
+  pushed_at: '2026-12-14T04:58:18Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1269,12 +1269,12 @@
   repo: openai/openai-agents-python
   category: agent-frameworks
   description: OpenAI's multi-agent workflow SDK
-  stars: 30473
-  forks: 4978
-  stars_checked: 2026-11-03
+  stars: 31229
+  forks: 5236
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T08:49:14Z'
+  pushed_at: '2026-12-14T06:07:09Z'
   archived: false
   status: practitioner-pick
   exclusion_reason: null
@@ -1285,12 +1285,12 @@
   repo: mvanhorn/last30days-skill
   category: agent-skills
   description: recent multi-source research
-  stars: 66436
-  forks: 5811
-  stars_checked: 2026-11-03
+  stars: 84220
+  forks: 7619
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:11:56Z'
+  pushed_at: '2026-12-13T18:41:59Z'
   archived: false
   status: rising
   exclusion_reason: null
@@ -1301,9 +1301,9 @@
   repo: 199-biotechnologies/claude-deep-research-skill
   category: agent-skills
   description: structured research with source validation
-  stars: 1205
-  forks: 129
-  stars_checked: 2026-11-03
+  stars: 1240
+  forks: 135
+  stars_checked: 2026-12-14
   license: null
   license_flag: null
   pushed_at: '2026-04-11T22:18:08Z'
@@ -1317,12 +1317,12 @@
   repo: cookiy-ai/user-research-skill
   category: agent-skills
   description: qualitative and quantitative user research
-  stars: 1574
-  forks: 68
-  stars_checked: 2026-11-03
+  stars: 1584
+  forks: 67
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T08:32:07Z'
+  pushed_at: '2026-12-11T09:52:54Z'
   archived: false
   status: rising
   exclusion_reason: null
@@ -1333,9 +1333,9 @@
   repo: ksimback/tech-debt-skill
   category: agent-skills
   description: file-cited technical debt audit (single commit so far)
-  stars: 626
-  forks: 38
-  stars_checked: 2026-11-03
+  stars: 651
+  forks: 41
+  stars_checked: 2026-12-14
   license: null
   license_flag: null
   pushed_at: '2026-04-25T22:17:13Z'
@@ -1349,12 +1349,12 @@
   repo: microsoft/generative-ai-for-beginners
   category: foundations
   description: Microsoft's 21-lesson generative AI course
-  stars: 122903
-  forks: 65822
-  stars_checked: 2026-11-03
+  stars: 125363
+  forks: 67774
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T18:55:18Z'
+  pushed_at: '2026-12-12T07:47:11Z'
   archived: false
   status: learning
   exclusion_reason: null
@@ -1365,12 +1365,12 @@
   repo: Shubhamsaboo/awesome-llm-apps
   category: agent-frameworks
   description: collection of LLM app examples with agents and RAG
-  stars: 143809
-  forks: 21159
-  stars_checked: 2026-11-03
+  stars: 148025
+  forks: 21868
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-10-22T19:10:10Z'
+  pushed_at: '2026-12-11T20:29:35Z'
   archived: false
   status: learning
   exclusion_reason: null
@@ -1381,12 +1381,12 @@
   repo: f/prompts.chat
   category: chat-uis
   description: curated prompt collection (formerly awesome-chatgpt-prompts)
-  stars: 175692
-  forks: 22420
-  stars_checked: 2026-11-03
+  stars: 179983
+  forks: 22859
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: mixed
-  pushed_at: '2026-11-03T08:32:35Z'
+  pushed_at: '2026-12-12T07:00:13Z'
   archived: false
   status: learning
   exclusion_reason: null
@@ -1397,12 +1397,12 @@
   repo: rasbt/LLMs-from-scratch
   category: foundations
   description: build a GPT-style LLM step by step in PyTorch
-  stars: 107745
-  forks: 16642
-  stars_checked: 2026-11-03
+  stars: 109942
+  forks: 16995
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: null
-  pushed_at: '2026-10-30T02:15:16Z'
+  pushed_at: '2026-12-10T20:07:49Z'
   archived: false
   status: learning
   exclusion_reason: null
@@ -1413,9 +1413,9 @@
   repo: mlabonne/llm-course
   category: training
   description: roadmap and notebooks for getting into LLMs
-  stars: 84877
-  forks: 9876
-  stars_checked: 2026-11-03
+  stars: 85718
+  forks: 9970
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
   pushed_at: '2026-02-05T13:09:26Z'
@@ -1429,12 +1429,12 @@
   repo: punkpeye/awesome-mcp-servers
   category: agent-frameworks
   description: curated list of MCP servers
-  stars: 97243
-  forks: 19120
-  stars_checked: 2026-11-03
+  stars: 99155
+  forks: 22597
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T04:38:05Z'
+  pushed_at: '2026-12-13T12:11:31Z'
   archived: false
   status: learning
   exclusion_reason: null
@@ -1445,12 +1445,12 @@
   repo: odysseus-dev/odysseus
   category: chat-uis
   description: self-hosted AI workspace for chat, agents, research and documents
-  stars: 94997
-  forks: 1874
-  stars_checked: 2026-11-03
+  stars: 96417
+  forks: 2101
+  stars_checked: 2026-12-14
   license: AGPL-3.0
   license_flag: null
-  pushed_at: '2026-11-03T05:53:59Z'
+  pushed_at: '2026-12-11T22:15:55Z'
   archived: false
   status: review
   exclusion_reason: 'integrity: star/fork ratio far above cohort median, pending human review'
@@ -1461,9 +1461,9 @@
   repo: multica-ai/andrej-karpathy-skills
   category: agent-skills
   description: single CLAUDE.md derived from Karpathy's notes on LLM coding pitfalls
-  stars: 228887
-  forks: 22822
-  stars_checked: 2026-11-03
+  stars: 241013
+  forks: 23969
+  stars_checked: 2026-12-14
   license: null
   license_flag: null
   pushed_at: '2026-04-20T10:05:04Z'
@@ -1477,9 +1477,9 @@
   repo: AUTOMATIC1111/stable-diffusion-webui
   category: generative-media
   description: Gradio web UI for Stable Diffusion
-  stars: 165235
-  forks: 31925
-  stars_checked: 2026-11-03
+  stars: 165433
+  forks: 30794
+  stars_checked: 2026-12-14
   license: AGPL-3.0
   license_flag: null
   pushed_at: '2026-03-02T07:00:53Z'
@@ -1493,12 +1493,12 @@
   repo: anthropics/claude-code
   category: coding-agents
   description: Anthropic's terminal coding agent
-  stars: 154386
-  forks: 25549
-  stars_checked: 2026-11-03
+  stars: 159202
+  forks: 25165
+  stars_checked: 2026-12-14
   license: null
   license_flag: null
-  pushed_at: '2026-11-03T01:25:46Z'
+  pushed_at: '2026-12-13T09:45:04Z'
   archived: false
   status: excluded
   exclusion_reason: 'proprietary core: public repo of a proprietary product (issues, docs and examples only)'
@@ -1509,9 +1509,9 @@
   repo: deepseek-ai/DeepSeek-V3
   category: foundations
   description: DeepSeek-V3 model release
-  stars: 104725
-  forks: 16751
-  stars_checked: 2026-11-03
+  stars: 105027
+  forks: 16739
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
   pushed_at: '2025-08-28T03:24:37Z'
@@ -1525,9 +1525,9 @@
   repo: karpathy/autoresearch
   category: training
   description: autonomous ML research loop
-  stars: 99155
-  forks: 13681
-  stars_checked: 2026-11-03
+  stars: 102221
+  forks: 13967
+  stars_checked: 2026-12-14
   license: null
   license_flag: null
   pushed_at: '2026-03-26T00:07:37Z'
@@ -1541,12 +1541,12 @@
   repo: hacksider/Deep-Live-Cam
   category: generative-media
   description: real-time face swap and video deepfake
-  stars: 97576
-  forks: 14236
-  stars_checked: 2026-11-03
+  stars: 99518
+  forks: 14571
+  stars_checked: 2026-12-14
   license: AGPL-3.0
   license_flag: null
-  pushed_at: '2026-10-27T06:43:25Z'
+  pushed_at: '2026-12-13T05:39:28Z'
   archived: false
   status: excluded
   exclusion_reason: 'responsible use: one-click deepfake tool'
@@ -1557,9 +1557,9 @@
   repo: blader/napkin
   category: agent-skills
   description: napkin-math skill for agents
-  stars: 642
-  forks: 53
-  stars_checked: 2026-11-03
+  stars: 834
+  forks: 71
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
   pushed_at: '2026-02-21T01:02:32Z'
@@ -1573,9 +1573,9 @@
   repo: levineam/qmd-skill
   category: agent-skills
   description: qmd search skill for agents
-  stars: 706
-  forks: 55
-  stars_checked: 2026-11-03
+  stars: 714
+  forks: 54
+  stars_checked: 2026-12-14
   license: null
   license_flag: null
   pushed_at: '2026-02-25T23:15:27Z'
@@ -1589,12 +1589,12 @@
   repo: ultraworkers/claw-code
   category: coding-agents
   description: Rust and Python rewrite tracking parity with the Claude Code source
-  stars: 194974
-  forks: 107562
-  stars_checked: 2026-11-03
+  stars: 194517
+  forks: 106711
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T01:23:47Z'
+  pushed_at: '2026-12-14T06:24:48Z'
   archived: false
   status: excluded
   exclusion_reason: 'derived from leaked proprietary code: src/AGENTS.md says the tree mirrors the Claude Code TypeScript source; created 2026-03-31'
@@ -1605,12 +1605,12 @@
   repo: morluto/rea
   category: vertical-apps
   description: reverse engineering of apps and binaries through one MCP server
-  stars: 425561
-  forks: 105988
-  stars_checked: 2026-11-03
+  stars: 498695
+  forks: 119790
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T13:48:56Z'
+  pushed_at: '2026-12-14T06:38:01Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -1621,15 +1621,15 @@
   repo: stablyai/orca
   category: assistants
   description: desktop orchestrator running coding agents in parallel worktrees
-  stars: 114165
-  forks: 7213
-  stars_checked: 2026-11-03
+  stars: 180786
+  forks: 11660
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:13:59Z'
+  pushed_at: '2026-12-14T06:37:22Z'
   archived: false
-  status: ranked
-  exclusion_reason: null
+  status: review
+  exclusion_reason: 'integrity: star jump 58% since 2026-11-03, pending human review'
   claude_tooling: false
   added: 2026-11-03
 - id: ruview
@@ -1637,12 +1637,12 @@
   repo: ruvnet/RuView
   category: vertical-apps
   description: WiFi signal sensing for pose, breathing and presence detection
-  stars: 102174
-  forks: 13276
-  stars_checked: 2026-11-03
+  stars: 107332
+  forks: 13975
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T12:14:16Z'
+  pushed_at: '2026-12-14T06:26:33Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -1653,12 +1653,12 @@
   repo: pbakaus/impeccable
   category: agent-skills
   description: design skills and a slop detector for coding agents
-  stars: 101156
-  forks: 5981
-  stars_checked: 2026-11-03
+  stars: 126253
+  forks: 7706
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-02T22:39:39Z'
+  pushed_at: '2026-12-14T06:25:10Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -1669,12 +1669,12 @@
   repo: debpalash/VoiceStudio
   category: generative-media
   description: local voice cloning, dubbing, dictation and narration studio
-  stars: 99711
-  forks: 11058
-  stars_checked: 2026-11-03
+  stars: 127266
+  forks: 14311
+  stars_checked: 2026-12-14
   license: AGPL-3.0
   license_flag: null
-  pushed_at: '2026-11-03T13:28:51Z'
+  pushed_at: '2026-12-14T04:34:30Z'
   archived: false
   status: review
   exclusion_reason: 'responsible use: voice cloning and dubbing tool; human to decide if it counts as a one-click deepfake tool'
@@ -1685,12 +1685,12 @@
   repo: opencv/opencv
   category: foundations
   description: computer vision library with a deep learning module
-  stars: 91423
-  forks: 57087
-  stars_checked: 2026-11-03
+  stars: 92038
+  forks: 57161
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T13:56:25Z'
+  pushed_at: '2026-12-14T05:40:08Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -1701,12 +1701,12 @@
   repo: cheaper-inference/OmniRoute
   category: mlops
   description: 'AI gateway: one endpoint routing to hundreds of model providers'
-  stars: 84142
-  forks: 12625
-  stars_checked: 2026-11-03
+  stars: 93956
+  forks: 14913
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T14:11:26Z'
+  pushed_at: '2026-12-14T06:31:36Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -1717,15 +1717,15 @@
   repo: Niko1221/Strata
   category: inference
   description: local inference engine for quantized Qwen models with an OpenAI-style API
-  stars: 38992
-  forks: 4231
-  stars_checked: 2026-11-03
+  stars: 62863
+  forks: 7072
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T23:27:51Z'
+  pushed_at: '2026-12-12T19:06:05Z'
   archived: false
-  status: ranked
-  exclusion_reason: null
+  status: review
+  exclusion_reason: 'integrity: star jump 61% since 2026-11-03, pending human review'
   claude_tooling: false
   added: 2026-11-03
 - id: laya
@@ -1733,12 +1733,12 @@
   repo: NandhaKishorM/laya
   category: foundations
   description: non-autoregressive decision models trained with proper scoring rules
-  stars: 34938
-  forks: 3124
-  stars_checked: 2026-11-03
+  stars: 36338
+  forks: 3254
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-01T21:25:53Z'
+  pushed_at: '2026-12-12T16:22:09Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -1749,12 +1749,12 @@
   repo: yetone/magpie
   category: mlops
   description: local gateway that switches the model behind each coding agent
-  stars: 28958
-  forks: 2470
-  stars_checked: 2026-11-03
+  stars: 48526
+  forks: 4549
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T13:44:04Z'
+  pushed_at: '2026-12-14T05:51:21Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -1765,12 +1765,12 @@
   repo: deepseek-ai/DeepInfer
   category: inference
   description: DeepSeek large-scale inference framework
-  stars: 25132
-  forks: 3052
-  stars_checked: 2026-11-03
+  stars: 28032
+  forks: 3496
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T07:31:59Z'
+  pushed_at: '2026-12-12T18:50:26Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -1781,12 +1781,12 @@
   repo: browser-use/jev-ultrafast
   category: agent-frameworks
   description: browser agent with an indexed action space and a small LLM
-  stars: 24121
-  forks: 1851
-  stars_checked: 2026-11-03
+  stars: 25052
+  forks: 1917
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T11:46:20Z'
+  pushed_at: '2026-11-30T08:38:53Z'
   archived: false
   status: ranked
   exclusion_reason: null
@@ -1797,12 +1797,12 @@
   repo: lexmount/moli
   category: data-rag
   description: Rust headless browser for AI agents
-  stars: 22395
-  forks: 617
-  stars_checked: 2026-11-03
+  stars: 25162
+  forks: 741
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T13:59:05Z'
+  pushed_at: '2026-12-14T06:37:19Z'
   archived: false
   status: review
   exclusion_reason: 'integrity: star/fork ratio 36.3 above 3x cohort median (8.3), pending human review'
@@ -1813,9 +1813,9 @@
   repo: google-research/harness2
   category: agent-frameworks
   description: recursive agent harnessing framework from Google Research
-  stars: 22298
-  forks: 2230
-  stars_checked: 2026-11-03
+  stars: 28619
+  forks: 2854
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
   pushed_at: '2026-11-02T02:17:27Z'
@@ -1829,9 +1829,9 @@
   repo: wheresryan22/anatomy
   category: agent-skills
   description: agent skill for isometric SVG and WebGL explainer figures
-  stars: 24324
-  forks: 2032
-  stars_checked: 2026-11-03
+  stars: 31429
+  forks: 2710
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
   pushed_at: '2026-10-18T20:20:24Z'
@@ -1845,12 +1845,12 @@
   repo: microsoft/ML-For-Beginners
   category: foundations
   description: 12-week classic machine learning curriculum
-  stars: 91963
-  forks: 22836
-  stars_checked: 2026-11-03
+  stars: 92798
+  forks: 23073
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-10-31T23:23:54Z'
+  pushed_at: '2026-12-12T20:58:32Z'
   archived: false
   status: learning
   exclusion_reason: null
@@ -1861,12 +1861,12 @@
   repo: datawhalechina/hello-agents
   category: agent-frameworks
   description: Chinese tutorial on building agents from scratch
-  stars: 85913
-  forks: 10702
-  stars_checked: 2026-11-03
+  stars: 89888
+  forks: 11226
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: null
-  pushed_at: '2026-10-13T22:28:54Z'
+  pushed_at: '2026-12-07T04:14:19Z'
   archived: false
   status: learning
   exclusion_reason: null
@@ -1877,9 +1877,9 @@
   repo: fighting41love/funNLP
   category: foundations
   description: Chinese and English NLP resource collection
-  stars: 84359
-  forks: 15310
-  stars_checked: 2026-11-03
+  stars: 85031
+  forks: 15285
+  stars_checked: 2026-12-14
   license: null
   license_flag: null
   pushed_at: '2024-05-10T07:38:24Z'
@@ -1893,12 +1893,12 @@
   repo: awesome-dsh-plugin/awesome-dsh-plugin
   category: coding-agents
   description: curated list of plugins for DeepSeek Harness
-  stars: 22194
-  forks: 6471
-  stars_checked: 2026-11-03
+  stars: 26637
+  forks: 11247
+  stars_checked: 2026-12-14
   license: CC0-1.0
   license_flag: null
-  pushed_at: '2026-11-02T23:45:09Z'
+  pushed_at: '2026-12-13T22:56:02Z'
   archived: false
   status: learning
   exclusion_reason: null
@@ -1909,9 +1909,9 @@
   repo: x1xhlol/system-prompts-and-models-of-ai-tools
   category: safety
   description: dump of AI tool system prompts
-  stars: 144426
-  forks: 34718
-  stars_checked: 2026-11-03
+  stars: 145157
+  forks: 34570
+  stars_checked: 2026-12-14
   license: GPL-3.0
   license_flag: null
   pushed_at: '2026-10-12T15:19:01Z'
@@ -1925,12 +1925,12 @@
   repo: Snailclimb/JavaGuide
   category: foundations
   description: Java interview and backend study guide
-  stars: 159402
-  forks: 46132
-  stars_checked: 2026-11-03
+  stars: 159878
+  forks: 46060
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-10-25T11:47:10Z'
+  pushed_at: '2026-12-11T11:22:55Z'
   archived: false
   status: excluded
   exclusion_reason: not AI/ML-first (general interview guide)
@@ -1941,12 +1941,12 @@
   repo: Chalarangelo/30-seconds-of-code
   category: foundations
   description: short coding snippets and articles
-  stars: 129396
-  forks: 12513
-  stars_checked: 2026-11-03
+  stars: 129733
+  forks: 12498
+  stars_checked: 2026-12-14
   license: CC-BY-4.0
   license_flag: null
-  pushed_at: '2026-10-26T16:14:24Z'
+  pushed_at: '2026-12-05T17:49:28Z'
   archived: false
   status: excluded
   exclusion_reason: not AI/ML-first
@@ -1957,12 +1957,12 @@
   repo: shadcn-ui/ui
   category: foundations
   description: React component collection
-  stars: 127261
-  forks: 12009
-  stars_checked: 2026-11-03
+  stars: 130566
+  forks: 11425
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T08:33:18Z'
+  pushed_at: '2026-12-10T16:15:37Z'
   archived: false
   status: excluded
   exclusion_reason: not AI/ML-first (general dev tool)
@@ -1973,12 +1973,12 @@
   repo: VoltAgent/awesome-design-md
   category: agent-skills
   description: collection of DESIGN.md files for UI generation
-  stars: 125398
-  forks: 13904
-  stars_checked: 2026-11-03
+  stars: 140287
+  forks: 15219
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-10-28T15:45:40Z'
+  pushed_at: '2026-12-11T11:18:58Z'
   archived: false
   status: excluded
   exclusion_reason: not AI/ML-first (curated list of design documents)
@@ -1989,12 +1989,12 @@
   repo: supabase/supabase
   category: data-rag
   description: Postgres development platform
-  stars: 114473
-  forks: 15780
-  stars_checked: 2026-11-03
+  stars: 115953
+  forks: 15082
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T14:13:03Z'
+  pushed_at: '2026-12-14T05:44:03Z'
   archived: false
   status: excluded
   exclusion_reason: not AI/ML-first (general dev tool)
@@ -2005,9 +2005,9 @@
   repo: florinpop17/app-ideas
   category: foundations
   description: collection of application ideas
-  stars: 98462
-  forks: 10695
-  stars_checked: 2026-11-03
+  stars: 98913
+  forks: 10666
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
   pushed_at: '2025-10-11T14:51:21Z'
@@ -2021,12 +2021,12 @@
   repo: D4Vinci/Scrapling
   category: data-rag
   description: web scraping framework
-  stars: 93854
-  forks: 9854
-  stars_checked: 2026-11-03
+  stars: 109345
+  forks: 11525
+  stars_checked: 2026-12-14
   license: BSD-3-Clause
   license_flag: null
-  pushed_at: '2026-11-02T20:16:23Z'
+  pushed_at: '2026-12-13T18:50:10Z'
   archived: false
   status: excluded
   exclusion_reason: not AI/ML-first (general scraper with AI extras)
@@ -2037,9 +2037,9 @@
   repo: deepseek-ai/DeepSeek-R1
   category: foundations
   description: DeepSeek reasoning model release
-  stars: 91994
-  forks: 11670
-  stars_checked: 2026-11-03
+  stars: 92085
+  forks: 11651
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
   pushed_at: '2025-06-27T08:35:54Z'
@@ -2053,12 +2053,12 @@
   repo: Developer-Y/cs-video-courses
   category: foundations
   description: list of computer science video courses
-  stars: 84537
-  forks: 11618
-  stars_checked: 2026-11-03
+  stars: 85172
+  forks: 11674
+  stars_checked: 2026-12-14
   license: null
   license_flag: null
-  pushed_at: '2026-10-31T22:05:30Z'
+  pushed_at: '2026-12-13T17:14:45Z'
   archived: false
   status: excluded
   exclusion_reason: not AI/ML-first (general CS list)
@@ -2069,12 +2069,12 @@
   repo: storytold/photocraft
   category: generative-media
   description: photo editor written in Rust
-  stars: 76461
-  forks: 13544
-  stars_checked: 2026-11-03
+  stars: 84419
+  forks: 14679
+  stars_checked: 2026-12-14
   license: Apache-2.0
   license_flag: null
-  pushed_at: '2026-11-03T14:11:09Z'
+  pushed_at: '2026-12-14T06:37:00Z'
   archived: false
   status: excluded
   exclusion_reason: not AI/ML-first
@@ -2085,12 +2085,12 @@
   repo: eternity4719/HowToLiveBetter
   category: foundations
   description: life guide in Chinese
-  stars: 72995
-  forks: 6407
-  stars_checked: 2026-11-03
+  stars: 79191
+  forks: 7020
+  stars_checked: 2026-12-14
   license: CC-BY-4.0
   license_flag: null
-  pushed_at: '2026-10-21T07:20:02Z'
+  pushed_at: '2026-12-09T02:16:22Z'
   archived: false
   status: excluded
   exclusion_reason: not AI/ML-first
@@ -2101,12 +2101,12 @@
   repo: Ebony-Vinyl/dsh-our-free-model
   category: mlops
   description: plugin giving keyless access to free model lanes
-  stars: 58599
-  forks: 1592
-  stars_checked: 2026-11-03
-  license: MIT
+  stars: 98069
+  forks: 2837
+  stars_checked: 2026-12-14
+  license: NOASSERTION
   license_flag: null
-  pushed_at: '2026-11-02T08:10:54Z'
+  pushed_at: '2026-12-14T02:54:10Z'
   archived: false
   status: excluded
   exclusion_reason: responsible use (API-abuse wrapper around third-party free tiers)
@@ -2117,12 +2117,12 @@
   repo: Gathin23/cleanyourtv
   category: foundations
   description: Android TV debloat tool
-  stars: 50971
-  forks: 6439
-  stars_checked: 2026-11-03
+  stars: 64684
+  forks: 8592
+  stars_checked: 2026-12-14
   license: NOASSERTION
   license_flag: null
-  pushed_at: '2026-11-03T04:38:30Z'
+  pushed_at: '2026-12-12T06:50:58Z'
   archived: false
   status: excluded
   exclusion_reason: not AI/ML-first
@@ -2133,12 +2133,12 @@
   repo: anywhere-labs/dsh-desktop
   category: coding-agents
   description: desktop client for DeepSeek Harness
-  stars: 34690
-  forks: 1569
-  stars_checked: 2026-11-03
+  stars: 37678
+  forks: 1700
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T12:01:17Z'
+  pushed_at: '2026-12-13T06:13:15Z'
   archived: false
   status: excluded
   exclusion_reason: 'not canonical: unaffiliated client carrying fork history of DeepSeek Harness'
@@ -2149,12 +2149,12 @@
   repo: guillaumemeyer/watermarks-remover
   category: safety
   description: tool to strip AI provenance marks
-  stars: 26089
-  forks: 2972
-  stars_checked: 2026-11-03
+  stars: 30453
+  forks: 3374
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-02T20:26:10Z'
+  pushed_at: '2026-12-11T15:10:17Z'
   archived: false
   status: excluded
   exclusion_reason: responsible use (removes AI provenance and watermarks)
@@ -2165,14 +2165,254 @@
   repo: KnifeLemon/Filee
   category: foundations
   description: offline file converter
-  stars: 21131
-  forks: 1279
-  stars_checked: 2026-11-03
+  stars: 36038
+  forks: 2041
+  stars_checked: 2026-12-14
   license: MIT
   license_flag: null
-  pushed_at: '2026-11-03T13:56:08Z'
+  pushed_at: '2026-12-11T12:21:45Z'
   archived: false
   status: excluded
   exclusion_reason: not AI/ML-first
   claude_tooling: false
   added: 2026-11-03
+- id: hyperframes
+  name: HyperFrames
+  repo: heygen-com/hyperframes
+  category: generative-media
+  description: video editing and generation with agents, HTML in, MP4 out
+  stars: 102262
+  forks: 9696
+  stars_checked: 2026-12-14
+  license: Apache-2.0
+  license_flag: null
+  pushed_at: '2026-12-14T06:39:13Z'
+  archived: false
+  status: ranked
+  exclusion_reason: null
+  claude_tooling: true
+  added: 2026-12-14
+- id: t3code
+  name: T3 Code
+  repo: pingdotgg/t3code
+  category: coding-agents
+  description: control plane for running coding agents from desktop or phone
+  stars: 99656
+  forks: 16832
+  stars_checked: 2026-12-14
+  license: MIT
+  license_flag: null
+  pushed_at: '2026-12-14T06:39:16Z'
+  archived: false
+  status: ranked
+  exclusion_reason: null
+  claude_tooling: false
+  added: 2026-12-14
+- id: dsh-go
+  name: dsh-Go
+  repo: ccch1mneyyy/dsh-Go
+  category: coding-agents
+  description: DeepSeek Harness client for Android and iOS
+  stars: 52406
+  forks: 2178
+  stars_checked: 2026-12-14
+  license: AGPL-3.0
+  license_flag: null
+  pushed_at: '2026-12-14T06:34:38Z'
+  archived: false
+  status: review
+  exclusion_reason: 'integrity: star/fork ratio 24.1 above 3x cohort median (8.0), pending human review'
+  claude_tooling: false
+  added: 2026-12-14
+- id: sculta
+  name: Sculta
+  repo: wrong-nebula/sculta
+  category: vertical-apps
+  description: headless 3D modeling engine with CLI and MCP server for agents
+  stars: 24339
+  forks: 1899
+  stars_checked: 2026-12-14
+  license: GPL-3.0
+  license_flag: null
+  pushed_at: '2026-12-13T12:46:48Z'
+  archived: false
+  status: ranked
+  exclusion_reason: null
+  claude_tooling: false
+  added: 2026-12-14
+- id: dsh-superagent-prototype
+  name: dsh-superagent
+  repo: deepseek-ai/dsh-superagent-prototype
+  category: coding-agents
+  description: research prototype of a proactive coding agent for one repository
+  stars: 25473
+  forks: 3240
+  stars_checked: 2026-12-14
+  license: MIT
+  license_flag: null
+  pushed_at: '2026-11-03T09:29:14Z'
+  archived: false
+  status: ranked
+  exclusion_reason: null
+  claude_tooling: false
+  added: 2026-12-14
+- id: craft-anything
+  name: Craft Anything
+  repo: storytold/craft-anything
+  category: generative-media
+  description: clean-room engine that studies software and has AI build a version
+  stars: 52475
+  forks: 10347
+  stars_checked: 2026-12-14
+  license: Apache-2.0
+  license_flag: null
+  pushed_at: '2026-12-13T16:32:32Z'
+  archived: false
+  status: review
+  exclusion_reason: 'responsible use: studies and re-creates existing apps and sites; human to decide if it fits the clean-room and canonical rules'
+  claude_tooling: false
+  added: 2026-12-14
+- id: artex
+  name: ARTEX
+  repo: BaaRai/ARTEX
+  category: safety
+  description: autonomous penetration testing with multi-agent workers
+  stars: 40641
+  forks: 14824
+  stars_checked: 2026-12-14
+  license: AGPL-3.0
+  license_flag: null
+  pushed_at: '2026-12-14T01:19:45Z'
+  archived: false
+  status: review
+  exclusion_reason: 'canonical: self-described community continuation of Autumn-27/ARTEX; dual-use offensive tool; human to decide'
+  claude_tooling: false
+  added: 2026-12-14
+- id: unslop
+  name: unslop
+  repo: heydamir/unslop
+  category: agent-skills
+  description: skill that redesigns AI-looking UI
+  stars: 29955
+  forks: 2017
+  stars_checked: 2026-12-14
+  license: CC-BY-4.0
+  license_flag: null
+  pushed_at: '2026-12-11T13:43:48Z'
+  archived: false
+  status: rising
+  exclusion_reason: null
+  claude_tooling: true
+  added: 2026-12-14
+- id: lemo-opuscar
+  name: Lemo-Opuscar
+  repo: lemomo-ai/lemo-opuscar
+  category: generative-media
+  description: film style library for coding agents, made entirely in code
+  stars: 29515
+  forks: 3919
+  stars_checked: 2026-12-14
+  license: NOASSERTION
+  license_flag: mixed
+  pushed_at: '2026-11-26T09:48:06Z'
+  archived: false
+  status: rising
+  exclusion_reason: null
+  claude_tooling: true
+  added: 2026-12-14
+- id: openai-math
+  name: OpenAI math
+  repo: openai/math
+  category: foundations
+  description: math manuscripts and Lean proofs produced by an OpenAI model
+  stars: 20098
+  forks: 2207
+  stars_checked: 2026-12-14
+  license: Apache-2.0
+  license_flag: null
+  pushed_at: '2026-12-12T17:28:33Z'
+  archived: false
+  status: learning
+  exclusion_reason: null
+  claude_tooling: false
+  added: 2026-12-14
+- id: droiddeck
+  name: DroidDeck
+  repo: Droid-Deck/DroidDeck
+  category: vertical-apps
+  description: SteamOS-style gaming and desktop environment for Android
+  stars: 24745
+  forks: 1271
+  stars_checked: 2026-12-14
+  license: GPL-3.0
+  license_flag: null
+  pushed_at: '2026-12-14T06:29:28Z'
+  archived: false
+  status: excluded
+  exclusion_reason: not AI/ML-first
+  claude_tooling: false
+  added: 2026-12-14
+- id: misterdownloadmanager
+  name: Mister Download Manager
+  repo: anefzaoui/misterdownloadmanager
+  category: vertical-apps
+  description: cross-platform download manager
+  stars: 24183
+  forks: 2034
+  stars_checked: 2026-12-14
+  license: GPL-3.0
+  license_flag: null
+  pushed_at: '2026-12-14T06:25:54Z'
+  archived: false
+  status: excluded
+  exclusion_reason: not AI/ML-first
+  claude_tooling: false
+  added: 2026-12-14
+- id: gpu-unlock
+  name: gpu-unlock
+  repo: Zagitta/gpu-unlock
+  category: inference
+  description: boot-time patch lifting GeForce tensor core throughput cap
+  stars: 23937
+  forks: 2479
+  stars_checked: 2026-12-14
+  license: null
+  license_flag: null
+  pushed_at: '2026-12-02T20:46:10Z'
+  archived: false
+  status: excluded
+  exclusion_reason: 'not AI/ML-first: GPU driver patch; no license file detected by the API'
+  claude_tooling: false
+  added: 2026-12-14
+- id: pdfcraft
+  name: PdfCraft
+  repo: storytold/pdfcraft
+  category: vertical-apps
+  description: pure Rust PDF reader and editor
+  stars: 23115
+  forks: 8045
+  stars_checked: 2026-12-14
+  license: Apache-2.0
+  license_flag: null
+  pushed_at: '2026-12-14T01:07:37Z'
+  archived: false
+  status: excluded
+  exclusion_reason: not AI/ML-first
+  claude_tooling: false
+  added: 2026-12-14
+- id: solidcraft
+  name: SolidCraft
+  repo: tangency-labs/solidcraft
+  category: vertical-apps
+  description: parametric 3D CAD app with MCP automation
+  stars: 21429
+  forks: 3103
+  stars_checked: 2026-12-14
+  license: Apache-2.0
+  license_flag: null
+  pushed_at: '2026-12-14T06:38:13Z'
+  archived: false
+  status: excluded
+  exclusion_reason: 'not AI/ML-first: CAD application with an MCP interface'
+  claude_tooling: false
+  added: 2026-12-14
