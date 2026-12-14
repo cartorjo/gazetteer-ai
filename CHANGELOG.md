@@ -18,3 +18,12 @@ Weekly entries, exits, rank moves of three or more places, new `review` flags an
 - Rank moves of 3+ places: every previously ranked entry below #35 moved down 3 or more places because of the new entries above it (for example vllm 42 -> 46, ragflow 43 -> 47, openhands 45 -> 49, crawl4ai 50 -> 55); no entry moved because of its own star change.
 - New `review` flags: moli (star/fork ratio 36.3 above 3x cohort median); voicestudio (human decision: voice cloning and dubbing against the responsible-use rule). odysseus stays in review.
 - Newly inactive: funnlp (no push since 2024-05-10) was added as learning and demoted to excluded; deepseek-r1 recorded as excluded (model release, inactive).
+
+## 2026-12-14 - weekly update (2 new, 2 out)
+
+- Entries into the top 48: hyperframes (#46), t3code (#47). Both are above the old #48 cutoff, so every entry between them and the old cutoff moved down.
+- Exits from the top 48 (demoted by the integrity rule, not removed): orca (star jump 58% since 2026-11-03), strata (star jump 61%). Both are now `review`. Near misses are now understand-anything (#49), ragflow (#50), openhands (#51), worldmonitor (#52), paddleocr (#53); vllm is #48.
+- Also added below the top 48: dsh-superagent-prototype and sculta (ranked, below the top 53); unslop and lemo-opuscar (rising); openai-math (learning); 5 entries recorded as excluded (not AI/ML-first): droiddeck, misterdownloadmanager, gpu-unlock, pdfcraft, solidcraft.
+- Rank moves of 3+ places: mostly caused by the new entries above them (for example ragflow 47 -> 50, understand-anything 52 -> 49, opencv 51 -> 55) and by star changes (ponytail 15 -> 11, tensorflow 10 -> 13, autogpt 12 -> 15, ui-ux-pro-max-skill 25 -> 18, graphify 26 -> 22, langflow 20 -> 23, langchain 22 -> 26, taste-skill 39 -> 31, tradingagents 31 -> 34, impeccable 45 -> 35, browser-use 32 -> 37, archify 48 -> 43).
+- New `review` flags: orca and strata (week-over-week star jump above 25%); dsh-go (star/fork ratio 24.1 above 3x cohort median 8.0); craft-anything (responsible use / clean-room question, human decision); artex (self-described continuation of Autumn-27/ARTEX, dual-use offensive tool, human decision).
+- Newly inactive: none.

@@ -2,7 +2,7 @@
 
 > The 48 most-starred open-source AI projects, ranked by live GitHub stars across 15 lifecycle categories.
 
-Last refreshed: 2026-11-03. Stars measure popularity, not quality or production readiness. This file is generated from `data/projects.yaml` by `scripts/build_readme.py`; never hand-edit it.
+Last refreshed: 2026-12-14. Stars measure popularity, not quality or production readiness. This file is generated from `data/projects.yaml` by `scripts/build_readme.py`; never hand-edit it.
 
 ## Contents
 
@@ -40,7 +40,6 @@ Ingestion, crawling, OCR, retrieval and vector stores. Lifecycle stage: Data.
 
 - [Firecrawl](https://github.com/firecrawl/firecrawl) - Web search, scrape and interact API for agents. ![stars](https://img.shields.io/github/stars/firecrawl/firecrawl?style=flat-square&label=stars)
 - [Agent-Reach](https://github.com/Panniantong/Agent-Reach) - Web, social and repo access with routing. ![stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=flat-square&label=stars)
-- [RAGFlow](https://github.com/infiniflow/ragflow) - RAG engine fused with agent capabilities. ![stars](https://img.shields.io/github/stars/infiniflow/ragflow?style=flat-square&label=stars)
 
 Practitioner picks - chosen on adoption, not stars:
 
@@ -115,6 +114,7 @@ Terminal and IDE coding agents and harness runtimes. Lifecycle stage: Apply.
 - [Codex](https://github.com/openai/codex) - OpenAI's Rust terminal coding agent. ![stars](https://img.shields.io/github/stars/openai/codex?style=flat-square&label=stars)
 - [pi](https://github.com/earendil-works/pi) - Unified LLM API, agent loop, TUI and coding CLI. ![stars](https://img.shields.io/github/stars/earendil-works/pi?style=flat-square&label=stars)
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open-source Gemini terminal agent. ![stars](https://img.shields.io/github/stars/google-gemini/gemini-cli?style=flat-square&label=stars)
+- [T3 Code](https://github.com/pingdotgg/t3code) - Control plane for running coding agents from desktop or phone. ![stars](https://img.shields.io/github/stars/pingdotgg/t3code?style=flat-square&label=stars)
 
 ## Personal and Multi-Agent Assistants
 
@@ -122,26 +122,25 @@ Always-on assistants and agent fleet managers. Lifecycle stage: Apply.
 
 - [OpenClaw](https://github.com/openclaw/openclaw) - Personal AI assistant on any OS and channel. ![stars](https://img.shields.io/github/stars/openclaw/openclaw?style=flat-square&label=stars)
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Self-improving agent with a learning loop. ![stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat-square&label=stars)
-- [Orca](https://github.com/stablyai/orca) - Desktop orchestrator running coding agents in parallel worktrees. ![stars](https://img.shields.io/github/stars/stablyai/orca?style=flat-square&label=stars)
 - [Paperclip](https://github.com/paperclipai/paperclip) - Manage fleets of agents at work. ![stars](https://img.shields.io/github/stars/paperclipai/paperclip?style=flat-square&label=stars)
 
 ## Agent Skills and Methodologies
 
 SKILL.md packs, personas and spec-driven methods. Lifecycle stage: Apply.
 
-- [superpowers](https://github.com/obra/superpowers) - Spec, plan, TDD and subagent-driven development skills. ![stars](https://img.shields.io/github/stars/obra/superpowers?style=flat-square&label=stars)
 - [mattpocock/skills](https://github.com/mattpocock/skills) - Small, composable engineering skills for coding agents. ![stars](https://img.shields.io/github/stars/mattpocock/skills?style=flat-square&label=stars)
+- [superpowers](https://github.com/obra/superpowers) - Spec, plan, TDD and subagent-driven development skills. ![stars](https://img.shields.io/github/stars/obra/superpowers?style=flat-square&label=stars)
 - [ECC](https://github.com/affaan-m/ECC) - Skills, instincts, memory and security for agent harnesses. ![stars](https://img.shields.io/github/stars/affaan-m/ECC?style=flat-square&label=stars)
-- [anthropics/skills](https://github.com/anthropics/skills) - Anthropic's public skills for Claude, from documents to MCP generation (license: mixed). ![stars](https://img.shields.io/github/stars/anthropics/skills?style=flat-square&label=stars)
 - [ponytail](https://github.com/DietrichGebert/ponytail) - Simplicity and YAGNI decision discipline. ![stars](https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&label=stars)
+- [anthropics/skills](https://github.com/anthropics/skills) - Anthropic's public skills for Claude, from documents to MCP generation (license: mixed). ![stars](https://img.shields.io/github/stars/anthropics/skills?style=flat-square&label=stars)
 - [agency-agents](https://github.com/msitarzewski/agency-agents) - Roster of specialized expert agent personas. ![stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=flat-square&label=stars)
-- [spec-kit](https://github.com/github/spec-kit) - GitHub's spec-driven development toolkit. ![stars](https://img.shields.io/github/stars/github/spec-kit?style=flat-square&label=stars)
 - [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - UI/UX design intelligence skill. ![stars](https://img.shields.io/github/stars/nextlevelbuilder/ui-ux-pro-max-skill?style=flat-square&label=stars)
+- [spec-kit](https://github.com/github/spec-kit) - GitHub's spec-driven development toolkit. ![stars](https://img.shields.io/github/stars/github/spec-kit?style=flat-square&label=stars)
 - [gstack](https://github.com/garrytan/gstack) - Opinionated Claude Code role toolkit (CEO, eng, QA). ![stars](https://img.shields.io/github/stars/garrytan/gstack?style=flat-square&label=stars)
-- [caveman](https://github.com/JuliusBrussee/caveman) - Token-cutting terse-output skill and proxy. ![stars](https://img.shields.io/github/stars/JuliusBrussee/caveman?style=flat-square&label=stars)
-- [agent-skills](https://github.com/addyosmani/agent-skills) - Production-grade engineering skills. ![stars](https://img.shields.io/github/stars/addyosmani/agent-skills?style=flat-square&label=stars)
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) - Anti-generic "good taste" design skill. ![stars](https://img.shields.io/github/stars/Leonxlnx/taste-skill?style=flat-square&label=stars)
+- [caveman](https://github.com/JuliusBrussee/caveman) - Token-cutting terse-output skill and proxy. ![stars](https://img.shields.io/github/stars/JuliusBrussee/caveman?style=flat-square&label=stars)
 - [Impeccable](https://github.com/pbakaus/impeccable) - Design skills and a slop detector for coding agents. ![stars](https://img.shields.io/github/stars/pbakaus/impeccable?style=flat-square&label=stars)
+- [agent-skills](https://github.com/addyosmani/agent-skills) - Production-grade engineering skills. ![stars](https://img.shields.io/github/stars/addyosmani/agent-skills?style=flat-square&label=stars)
 
 ## Agent Memory and Code Understanding
 
@@ -167,6 +166,7 @@ Image, video and audio generation tooling. Lifecycle stage: Apply.
 
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - Node-graph diffusion GUI, API and backend. ![stars](https://img.shields.io/github/stars/Comfy-Org/ComfyUI?style=flat-square&label=stars)
 - [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - Topic-to-HD short video pipeline. ![stars](https://img.shields.io/github/stars/harry0703/MoneyPrinterTurbo?style=flat-square&label=stars)
+- [HyperFrames](https://github.com/heygen-com/hyperframes) - Video editing and generation with agents, HTML in, MP4 out. ![stars](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square&label=stars)
 
 ## Vertical AI Apps
 
@@ -199,17 +199,19 @@ Practitioner picks - chosen on adoption, not stars:
 
 Ranks 49 to 53. They enter the list automatically when they overtake an entry above.
 
-- [OpenHands](https://github.com/OpenHands/OpenHands) - AI-driven software development platform. ![stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=flat-square&label=stars)
-- [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - PDFs and images to LLM-ready structured data. ![stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=flat-square&label=stars)
-- [OpenCV](https://github.com/opencv/opencv) - Computer vision library with a deep learning module. ![stars](https://img.shields.io/github/stars/opencv/opencv?style=flat-square&label=stars)
 - [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) - Interactive codebase knowledge graph. ![stars](https://img.shields.io/github/stars/Egonex-AI/Understand-Anything?style=flat-square&label=stars)
+- [RAGFlow](https://github.com/infiniflow/ragflow) - RAG engine fused with agent capabilities. ![stars](https://img.shields.io/github/stars/infiniflow/ragflow?style=flat-square&label=stars)
+- [OpenHands](https://github.com/OpenHands/OpenHands) - AI-driven software development platform. ![stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=flat-square&label=stars)
 - [worldmonitor](https://github.com/koala73/worldmonitor) - AI-powered global news and situational dashboard. ![stars](https://img.shields.io/github/stars/koala73/worldmonitor?style=flat-square&label=stars)
+- [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - PDFs and images to LLM-ready structured data. ![stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=flat-square&label=stars)
 
 ## Rising skills
 
 Niche agent skills that are growing fast but are well below the ranking threshold. Unranked.
 
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill) - Recent multi-source research. ![stars](https://img.shields.io/github/stars/mvanhorn/last30days-skill?style=flat-square&label=stars)
+- [unslop](https://github.com/heydamir/unslop) - Skill that redesigns AI-looking UI. ![stars](https://img.shields.io/github/stars/heydamir/unslop?style=flat-square&label=stars)
+- [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) - Film style library for coding agents, made entirely in code. ![stars](https://img.shields.io/github/stars/lemomo-ai/lemo-opuscar?style=flat-square&label=stars)
 - [user-research-skill](https://github.com/cookiy-ai/user-research-skill) - Qualitative and quantitative user research. ![stars](https://img.shields.io/github/stars/cookiy-ai/user-research-skill?style=flat-square&label=stars)
 
 ## Learning and lists
@@ -224,6 +226,7 @@ Courses, books, curated lists and prompt collections. Reading material is never 
 - [ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) - 12-week classic machine learning curriculum. ![stars](https://img.shields.io/github/stars/microsoft/ML-For-Beginners?style=flat-square&label=stars)
 - [hello-agents](https://github.com/datawhalechina/hello-agents) - Chinese tutorial on building agents from scratch. ![stars](https://img.shields.io/github/stars/datawhalechina/hello-agents?style=flat-square&label=stars)
 - [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) - Curated list of plugins for DeepSeek Harness. ![stars](https://img.shields.io/github/stars/awesome-dsh-plugin/awesome-dsh-plugin?style=flat-square&label=stars)
+- [OpenAI math](https://github.com/openai/math) - Math manuscripts and Lean proofs produced by an OpenAI model. ![stars](https://img.shields.io/github/stars/openai/math?style=flat-square&label=stars)
 
 ## Methodology and data
 
