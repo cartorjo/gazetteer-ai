@@ -18,3 +18,12 @@ Weekly entries, exits, rank moves of three or more places, new `review` flags an
 - Rank moves of 3+ places: every previously ranked entry below #35 moved down 3 or more places because of the new entries above it (for example vllm 42 -> 46, ragflow 43 -> 47, openhands 45 -> 49, crawl4ai 50 -> 55); no entry moved because of its own star change.
 - New `review` flags: moli (star/fork ratio 36.3 above 3x cohort median); voicestudio (human decision: voice cloning and dubbing against the responsible-use rule). odysseus stays in review.
 - Newly inactive: funnlp (no push since 2024-05-10) was added as learning and demoted to excluded; deepseek-r1 recorded as excluded (model release, inactive).
+
+## 2026-12-21 - weekly update (3 new, 1 out)
+
+- Entries into the top 48: hyperframes (#42), t3code (#45), understand-anything (#48, back from near misses; repo followed to KnowifyLab/Understand-Anything).
+- Exits from the top 48 (now near misses, not removed): ragflow (#51). omniroute enters the near misses at #52, paddleocr drops to #53, worldmonitor is #50.
+- Also added below the top 48: freefall, sculta, unslop, lemo-opuscar, rea-video, dsh-superagent, jane-street-agent-skills (ranked); openai-math (learning); 11 entries recorded as excluded so discovery stops resurfacing them (dsh-purge, gpu-unlock, rattle, argus, misterdownloadmanager, droiddeck, pdfcraft, solidcraft, hentai-park, arke, filmcraft).
+- Rank moves of 3+ places: mostly caused by the new entries above them (for example ponytail 15 -> 10, tensorflow 10 -> 13, autogpt 12 -> 15, pytorch 43 -> 46, ragflow 47 -> 51, omniroute 58 -> 52); no new entry reached the top 10.
+- New `review` flags: orca (star jump 75% since 2026-11-03), impeccable (28%), strata (72%), magpie (76%); dsh-go (star/fork ratio 26.3 above 3x cohort median 7.9); artex and craft-anything (human decision, responsible use / scope). Existing review entries stay in review.
+- Newly inactive: none.
